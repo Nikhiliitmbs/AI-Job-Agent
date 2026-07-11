@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+frontend/dist/
+backend/bin/
+backend/obj/
+
+# Databases
+backend/app.db
+backend/*.db
+*.db
+*.db-journal
+
+# User and editor files
+*.user
+*.suo
+.vscode/
+.idea/
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+.tmp/
